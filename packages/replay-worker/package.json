@@ -52,7 +52,7 @@
   },
   "homepage": "https://docs.sentry.io/platforms/javascript/session-replay/",
   "dependencies": {
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   },
   "devDependencies": {
     "@sentry-internal/rollup-utils": "11.12.0"
